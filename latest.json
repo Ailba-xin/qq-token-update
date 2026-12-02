@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
-  "note": "手机版支持复制链接/浏览器打开；窗口可全选；只识别代付软件窗口",
+  "version": "1.0.2",
+  "note": "测试更新通道",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
   "sha256": "d100fccdf2c50d974222d11bd5df70ec1b0ca300c433583935e52ca029177cee"
 }
