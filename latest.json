@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "note": "首个支持在线更新的版本",
+  "version": "1.0.1",
+  "note": "手机版支持复制链接 / 浏览器打开；窗口选择可全选；只识别代付软件窗口",
   "url": "https://cdn.jsdelivr.net/gh/Ailba-xin/qq-token-update@main/QqTokenBoard.exe",
-  "sha256": "7c4755ec0fb15ea2608ae4fadb31e40a9500a1ab32ad2f7898e2630335709d3b"
+  "sha256": "3bd4a9372d77cb32004fc8ec913f50673065135238118cf6f9cb0a0d724b262d"
 }
