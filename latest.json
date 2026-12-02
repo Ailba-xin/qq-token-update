@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
-  "note": "代付自动先点Q币，再点是、切换验证方式、填码",
+  "version": "1.0.4",
+  "note": "自动禁用雷电游戏中心（安卓14反复崩溃弹窗）",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "0eeec1e95bd329edd72ae49e6c01a33c6f3e0a5712a1186bd415ee521633fb52"
+  "sha256": "07d7c00edc1c24eb9e52d40504b066b47e47df82b36193ff1744e8d8b7b20aa3"
 }
