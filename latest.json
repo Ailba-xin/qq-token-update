@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
-  "note": "去掉手机版按钮",
+  "version": "1.0.3",
+  "note": "代付自动先点Q币，再点是、切换验证方式、填码",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "1708085e2a2e81ef59f8b590971526a9868feffa3aa682d27aee8ac9ec2b7a32"
+  "sha256": "0eeec1e95bd329edd72ae49e6c01a33c6f3e0a5712a1186bd415ee521633fb52"
 }
