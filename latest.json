@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
-  "note": "自动禁用雷电游戏中心（安卓14反复崩溃弹窗）",
+  "version": "1.0.5",
+  "note": "窗口标题支持 [9] - 0121553058 格式，前导0自动忽略",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "07d7c00edc1c24eb9e52d40504b066b47e47df82b36193ff1744e8d8b7b20aa3"
+  "sha256": "e449e2fd9c028992a0f45d155db4e109c3f851654207ff0dfd694187b8dfb8ae"
 }
