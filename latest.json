@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.28",
-    "note":  "monitor mode: check current user every 2h, log login state",
+    "version":  "1.0.29",
+    "note":  "safe shutdown: sync + poweroff before quit, prevents login loss",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "fc256cd92dd41c83c6e62eab0e2b8f2b94c11a2a6f94cd0166da99de59b1afbc"
+    "sha256":  "717a924816f818f4cf043250d1a53c6b3e77147f0e712f8dc061144f34abb429"
 }
