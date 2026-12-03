@@ -1,6 +1,6 @@
 {
-  "version": "1.0.17",
-  "note": "保登录：启动实例时自动校时 + 安全中心加入电池白名单",
+  "version": "1.0.18",
+  "note": "种子守护日志区分已登录/未登录，方便看哪天掉的",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "5654466d41673a29173abe307c1f9356e957af6ccaf71358b8bf092e55267231"
+  "sha256": "75c99866ff6ab4fc33ceddadbebc29cee102454e38a5259e88e6edf98c0a365b"
 }
