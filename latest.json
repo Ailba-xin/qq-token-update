@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.25",
-    "note":  "keepalive covers all instances and all users every 6h",
+    "version":  "1.0.27",
+    "note":  "alert when an account needs re-scan",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "cc2d804d47b78a42d8a251d036664b38beb76dcf62b170b28d917e704443bb41"
+    "sha256":  "101a9ffba29d9d10c10d5b9e62f472c1d89fd7f6571474818b68629df856fcf9"
 }
