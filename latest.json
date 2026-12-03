@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.27",
-    "note":  "alert when an account needs re-scan",
+    "version":  "1.0.28",
+    "note":  "monitor mode: check current user every 2h, log login state",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "101a9ffba29d9d10c10d5b9e62f472c1d89fd7f6571474818b68629df856fcf9"
+    "sha256":  "fc256cd92dd41c83c6e62eab0e2b8f2b94c11a2a6f94cd0166da99de59b1afbc"
 }
