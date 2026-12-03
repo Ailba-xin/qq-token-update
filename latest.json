@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.29",
-    "note":  "safe shutdown: sync + poweroff before quit, prevents login loss",
+    "version":  "1.0.30",
+    "note":  "safe exit button: sync + poweroff all instances then exit",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "717a924816f818f4cf043250d1a53c6b3e77147f0e712f8dc061144f34abb429"
+    "sha256":  "2a35ec25450c0ef3498f04fe1ddf1e1816709638d1c0a5345711fdb9ad118c74"
 }
