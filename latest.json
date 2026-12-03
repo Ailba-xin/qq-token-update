@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.30",
-    "note":  "safe exit button: sync + poweroff all instances then exit",
+    "version":  "1.0.31",
+    "note":  "deep monitor: every 30min check all users of running instances",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "2a35ec25450c0ef3498f04fe1ddf1e1816709638d1c0a5345711fdb9ad118c74"
+    "sha256":  "e4d5ccf6923cc2a964ccc537abef87d8d80e223983f817d8859edd5e2f3b80c3"
 }
