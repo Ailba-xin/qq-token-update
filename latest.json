@@ -1,6 +1,6 @@
 {
-  "version": "1.0.8",
-  "note": "种子守护：点一下=立即同步，右键=关闭",
+  "version": "1.0.9",
+  "note": "种子守护：每天自动开一台→按用户抓 seed→关掉",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "016b2555a15990db8a524f5d7c533726d240aa3d4128789c67f05601ee555a88"
+  "sha256": "05b7ce7778c52dcfe1b5dbca323c2b2d0cfe0350dd11b7b34d979fade3dea960"
 }
