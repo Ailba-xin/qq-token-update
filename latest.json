@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.22",
-    "note":  "background version check is fully invisible",
+    "version":  "1.0.24",
+    "note":  "keepalive: open QQ token app every 20 min in background",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "81107809c4530b0b1dd1eccf9c5fc35b7bfdeedbe4df4339556b2faaf8b52ed7"
+    "sha256":  "51370187f30d5313d29ab34a37764748a9a0de3478d183f021dd1113b9f3cb4b"
 }
