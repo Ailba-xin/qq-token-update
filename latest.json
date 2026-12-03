@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "note": "种子守护：默认同步后保持实例运行（关机=掉登录）；未登录会跳过并提示",
+  "version": "1.0.11",
+  "note": "种子守护：每天一台一台开机→切用户→抓seed→关机（登录状态不会丢）",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "1bb190d6428ea7ffb382217100fc8f0e4f9264732f0fb813031e5fa2a3a98d49"
+  "sha256": "7463aefa7b1f293c69d15cbf23ad26ac760442677962b863f4d072a77d829154"
 }
