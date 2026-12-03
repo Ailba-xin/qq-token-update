@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.18",
-    "note":  "seed keeper log: logged-in vs logged-out",
+    "version":  "1.0.19",
+    "note":  "keeper log: logged-in vs logged-out (fixed version)",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "75c99866ff6ab4fc33ceddadbebc29cee102454e38a5259e88e6edf98c0a365b"
+    "sha256":  "4f271801a016ca903325d41e624c63c8329d73d24722912ec3094cd6723d539e"
 }
