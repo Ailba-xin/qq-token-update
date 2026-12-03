@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "note": "一键填码用剪贴板粘贴+重试3次，速度快很多、失败会说明原因",
+  "version": "1.0.7",
+  "note": "新增种子守护：每小时把运行中实例的最新 seed 同步回板子",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "456836634287fc408b209c5a35ea92f3e0f4d25bb2293557502b522c21ea8829"
+  "sha256": "6f8e0130b8f91bf778632dcfa36f0c99e3130330f2daf08d4fa9dd5dbf9307a2"
 }
