@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.24",
-    "note":  "keepalive: open QQ token app every 20 min in background",
+    "version":  "1.0.25",
+    "note":  "keepalive covers all instances and all users every 6h",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "51370187f30d5313d29ab34a37764748a9a0de3478d183f021dd1113b9f3cb4b"
+    "sha256":  "cc2d804d47b78a42d8a251d036664b38beb76dcf62b170b28d917e704443bb41"
 }
