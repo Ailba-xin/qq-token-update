@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14",
-  "note": "种子守护默认只同步已开实例；自动开机改为右键可选",
+  "version": "1.0.15",
+  "note": "去掉强制杀进程和 quitall，避免把安全中心登录搞掉",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "63bffb2625631b71ce5ffee5a82fa0441094e613c6edb3f6866063a34baa5a96"
+  "sha256": "b43522802914c01efbb07836523a604cfa3e50e0e190aab0229f38f37e632ddc"
 }
