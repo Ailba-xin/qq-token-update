@@ -1,6 +1,6 @@
 {
-  "version": "1.0.11",
-  "note": "种子守护：每天一台一台开机→切用户→抓seed→关机（登录状态不会丢）",
+  "version": "1.0.12",
+  "note": "修掉给实例开 root 导致启动卡住的问题",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "7463aefa7b1f293c69d15cbf23ad26ac760442677962b863f4d072a77d829154"
+  "sha256": "939b04c05052c0470d07e5fbf79df3659aaea67d309e5fc5a7c6b7e5c2097281"
 }
