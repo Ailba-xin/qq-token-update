@@ -1,6 +1,6 @@
 {
     "version":  "1.0.18",
-    "note":  "种子守护日志区分已登录vs未登录",
+    "note":  "seed keeper log: logged-in vs logged-out",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
     "sha256":  "75c99866ff6ab4fc33ceddadbebc29cee102454e38a5259e88e6edf98c0a365b"
 }
