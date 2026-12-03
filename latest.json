@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "note": "启动实例时自动关闭安卓动画，操作更跟手",
+  "version": "1.0.17",
+  "note": "保登录：启动实例时自动校时 + 安全中心加入电池白名单",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "0cd48e372c1c8b547e7370517ab24cdfbaaed6d1b5a7832f8bf971843693338b"
+  "sha256": "5654466d41673a29173abe307c1f9356e957af6ccaf71358b8bf092e55267231"
 }
