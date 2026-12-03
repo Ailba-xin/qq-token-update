@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.20",
-    "note":  "update check is fully silent in background",
+    "version":  "1.0.21",
+    "note":  "no automatic update check; only manual",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "7f5b37ef388a6eb8e2679b6fb85ca74164bbd0181acec454fa10227b49219e87"
+    "sha256":  "2f8f2e22a928de8d7a29ba9c0434b2b738b76e0bf8ca8f0b0a3ac08da98d7ad5"
 }
