@@ -1,6 +1,6 @@
 {
-  "version": "1.0.12",
-  "note": "修掉给实例开 root 导致启动卡住的问题",
+  "version": "1.0.13",
+  "note": "种子守护去掉不可靠的登录预检，改成直接抓+失败重试",
   "url": "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-  "sha256": "939b04c05052c0470d07e5fbf79df3659aaea67d309e5fc5a7c6b7e5c2097281"
+  "sha256": "36769bb6069fbc3ee70985b4a16fba0ac7493c4c7428899e15cabc52cd074284"
 }
