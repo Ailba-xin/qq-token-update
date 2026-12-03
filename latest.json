@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.19",
-    "note":  "keeper log: logged-in vs logged-out (fixed version)",
+    "version":  "1.0.20",
+    "note":  "update check is fully silent in background",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "4f271801a016ca903325d41e624c63c8329d73d24722912ec3094cd6723d539e"
+    "sha256":  "7f5b37ef388a6eb8e2679b6fb85ca74164bbd0181acec454fa10227b49219e87"
 }
