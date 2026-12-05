@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.43",
-    "note":  "auto update via external updater",
+    "version":  "1.0.44",
+    "note":  "user-confirmed update via updater",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "c58613fd397270576d6875372af99592e5f393d1348a2abea536c5380259f82a"
+    "sha256":  "95e2e000ba16014b08c0621a73f69e4e8b3ae2ed0931db5be7d54b5cf9f2ca82"
 }
