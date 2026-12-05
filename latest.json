@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.46",
-    "note":  "更新只替换exe，自动备份旧版，数据文件不动",
+    "version":  "1.0.47",
+    "note":  "新增批量删除（Ctrl/Shift 多选，删除前自动备份）",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "0f336901593a19c66babb6536edb250c2f37b730659a0612ffd99256b24ab56e"
+    "sha256":  "52be8305bc8b19f2a1b3eb90af8a9b59c5d2008779ebe8522b377d0d9fd1fc2f"
 }
