@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.37",
-    "note":  "big-view countdown fix, remove 24h bar, keepalive false-alarm fix, faster user switch, auto-skip bad index, tray, silent auto-update",
+    "version":  "1.0.38",
+    "note":  "auto-update self test",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "5063048664850d34ed6df97b70e13cabc52c72e28e17c7b68418f780d0d6543f"
+    "sha256":  "cf0a9a266f9b1a16e5bca58b91de7963d6579a1632485eb00638ec0d5ea6a136"
 }
