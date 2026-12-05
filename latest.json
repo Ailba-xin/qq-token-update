@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.31",
-    "note":  "deep monitor: every 30min check all users of running instances",
+    "version":  "1.0.37",
+    "note":  "big-view countdown fix, remove 24h bar, keepalive false-alarm fix, faster user switch, auto-skip bad index, tray, silent auto-update",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "e4d5ccf6923cc2a964ccc537abef87d8d80e223983f817d8859edd5e2f3b80c3"
+    "sha256":  "5063048664850d34ed6df97b70e13cabc52c72e28e17c7b68418f780d0d6543f"
 }
