@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.49",
-    "note":  "新增【更新】按钮，有新版本时按钮变橙色提示",
+    "version":  "1.0.50",
+    "note":  "演示：有新版本时按钮变橙色",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "ee2396582ba5e788c9821a13da41112e5d43ee1ce9b6955aea2d169a6a44b43a"
+    "sha256":  "269e6d277e4beb6f5cc21a294a80946b189f2ba45372cacb6956db4ead2cea0a"
 }
