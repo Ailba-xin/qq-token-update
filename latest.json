@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.47",
-    "note":  "新增批量删除（Ctrl/Shift 多选，删除前自动备份）",
+    "version":  "1.0.48",
+    "note":  "新增批量删除：勾选式列表，支持全选/反选/一键删除",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "52be8305bc8b19f2a1b3eb90af8a9b59c5d2008779ebe8522b377d0d9fd1fc2f"
+    "sha256":  "50c0d6e6d9c517f21631c4fb8ef8279d733f03edb17c1285a73a18d90da0e87a"
 }
