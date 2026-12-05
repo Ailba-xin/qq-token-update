@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.41",
-    "note":  "auto update diagnostics",
+    "version":  "1.0.42",
+    "note":  "auto-update fixed: writable dir, unique temp name, longer timeout",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "cc1c448d51bde2f4df48a5efeda538c7a6481f9bd5885cba05dd0f4962c4c65c"
+    "sha256":  "492cd6aec4017d4871d3fce420ea721759bafd5adb5687663b707ed286e99d8f"
 }
