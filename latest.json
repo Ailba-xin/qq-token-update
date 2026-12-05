@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.53",
-    "note":  "演示红点",
+    "version":  "1.0.54",
+    "note":  "现代更新弹窗（要点列表+绿色安全提示）、更新按钮红点",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "6d580bb9eef6730e2ac43a2c3541cbe395cfcc490cd643c6ca1e2eaafc8799b3"
+    "sha256":  "abfd8037baf8e11d59adf36365b8380db6b44e8b4251ef410a05016676001785"
 }
