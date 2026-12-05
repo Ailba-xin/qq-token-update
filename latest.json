@@ -1,6 +1,6 @@
 {
-    "version":  "1.0.39",
-    "note":  "fix silent auto-update (null button guard)",
+    "version":  "1.0.40",
+    "note":  "auto update verify",
     "url":  "https://ailba-xin.github.io/qq-token-update/QqTokenBoard.exe",
-    "sha256":  "3edaf9cf887b758e771297ac129fc378478b9d883b3634f6b9f6a809438d0771"
+    "sha256":  "df33148a5683ba07f65a4c0c97867bc128a3c22416e0b97277d33a5cbaf97e23"
 }
